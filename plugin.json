@@ -1,0 +1,53 @@
+{
+  "abi": 1,
+  "id": "lyrion",
+  "name": "Lyrion",
+  "version": "1.0.0",
+  "description": "Lyrion music provider for cliamp",
+  "permissions": [
+    "provider",
+    "http",
+    "credentials"
+  ],
+  "commands": [
+    "check"
+  ],
+  "provider": {
+    "features": [
+      "search",
+      "artists",
+      "albums",
+      "resolve"
+    ],
+    "legacy_prefix": "lyrion://track/",
+    "album_sort": [
+      {
+        "id": "album",
+        "name": "By Name"
+      },
+      {
+        "id": "new",
+        "name": "Recently Added"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "url",
+      "label": "Url"
+    },
+    {
+      "key": "user",
+      "label": "User"
+    },
+    {
+      "key": "password",
+      "label": "Password",
+      "secret": true
+    },
+    {
+      "key": "show_unplayable",
+      "label": "Show unplayable"
+    }
+  ]
+}
