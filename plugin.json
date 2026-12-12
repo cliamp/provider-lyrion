@@ -2,8 +2,8 @@
   "abi": 1,
   "id": "lyrion",
   "name": "Lyrion",
-  "version": "1.0.0",
-  "description": "Lyrion music provider for cliamp",
+  "version": "1.1.0",
+  "description": "Browse and play the music on a Lyrion Music Server.",
   "permissions": [
     "provider",
     "http",
@@ -34,11 +34,11 @@
   "fields": [
     {
       "key": "url",
-      "label": "Url"
+      "label": "Server URL"
     },
     {
       "key": "user",
-      "label": "User"
+      "label": "Username"
     },
     {
       "key": "password",
@@ -47,7 +47,7 @@
     },
     {
       "key": "show_unplayable",
-      "label": "Show unplayable"
+      "label": "Show unavailable tracks"
     }
   ]
 }

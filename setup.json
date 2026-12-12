@@ -1,0 +1,28 @@
+{
+  "intro": "Browse and play the music on a Lyrion Music Server.",
+  "needs": [
+    "Lyrion server URL",
+    "Account details if your server requires them"
+  ],
+  "next": "For a private server, list its IP and port in [plugins] allowed_private_addresses.",
+  "fields": {
+    "url": {
+      "help": "Include the scheme and port, for example http://192.168.1.20:9000.",
+      "required": true
+    },
+    "user": {
+      "help": "Optional. Leave blank if your server allows anonymous access."
+    },
+    "password": {
+      "help": "Optional. Use your Lyrion account password."
+    },
+    "show_unplayable": {
+      "help": "Include entries from server plugins that cannot stream audio to cliamp.",
+      "default": "false",
+      "choices": [
+        "false",
+        "true"
+      ]
+    }
+  }
+}
